@@ -1,5 +1,8 @@
 # dsh-wsl-common
 
+> **DSH 0.3.0-rc.1:** verified with DeepSeek Harness `0.3.0-rc.1` (`engines.dsh: ^0.3.0-rc.1`).
+
+
 Shared WSL/Windows helpers for [dsh-wsl-*](https://github.com/173787247?q=dsh-wsl) plugins.
 
 - `lib/wsl-host.js` — `runPowerShell`, `runCmd`, `windowsBin`, `detectWsl`, `distroName`
@@ -30,4 +33,3 @@ flowchart LR
 ```
 
 Suite diagram and version snapshot: [dsh-wsl-kit](https://github.com/173787247/dsh-wsl-kit#how-the-pieces-fit). This library is **0.2.0** (not in install.sh). Do not copy that matrix into this README.
-

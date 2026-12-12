@@ -1,5 +1,8 @@
 # dsh-wsl-common
 
+> **DSH 0.3.0-rc.1：** 与 DeepSeek Harness `0.3.0-rc.1` 一起验证（`engines.dsh: ^0.3.0-rc.1`）。
+
+
 [dsh-wsl-*](https://github.com/173787247?q=dsh-wsl) 插件共用的 WSL/Windows 工具库。
 
 - `lib/wsl-host.js` — PowerShell/cmd 调用、`detectWsl` 等
@@ -28,4 +31,3 @@ flowchart LR
 ```
 
 整套关系图和版本快照：[dsh-wsl-kit 中文说明](https://github.com/173787247/dsh-wsl-kit/blob/master/README.zh.md)。本库是 **0.2.0**（不在 install.sh）。不要把那份总表抄进本 README。
-
