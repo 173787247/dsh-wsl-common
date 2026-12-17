@@ -1,6 +1,6 @@
 # dsh-wsl-common
 
-> **DSH 0.3.0-rc.2：** 与 DeepSeek Harness `0.3.0-rc.2` 一起验证（`engines.dsh: ^0.3.0-rc.2`）。
+> **DSH 0.3.0-rc.4：** 与 DeepSeek Harness `0.3.0-rc.4` 一起验证（`engines.dsh: ^0.3.0-rc.4`）。
 
 
 [dsh-wsl-*](https://github.com/173787247?q=dsh-wsl) 插件共用的 WSL/Windows 工具库。
