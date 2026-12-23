@@ -1,6 +1,6 @@
 # dsh-wsl-common
 
-> **DSH 0.3.0-rc.4:** verified with DeepSeek Harness `0.3.0-rc.4` (`engines.dsh: ^0.3.0-rc.4`).
+> **DSH 0.4.0-alpha.1:** verified with DeepSeek Harness `0.4.0-alpha.1` (`engines.dsh: ^0.4.0-alpha.1`).
 
 
 Shared WSL/Windows helpers for [dsh-wsl-*](https://github.com/173787247?q=dsh-wsl) plugins.
